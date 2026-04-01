@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Segunda entrega Rinaldi Emanuel | Comisión 96015</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <h1><span>Trivia Millonaria - Segunda Entrega - Rinaldi Emanuel</span></h1>
+      <hr />
+      <h2>
+        Este proyecto es una trivia interactiva hecha en JavaScript. Ahora se
+        integra con HTML y CSS para que la interacción sea más visual y
+        dinámica. El jugador compite contra tres rivales ficticios. Cada
+        respuesta correcta suma 3 puntos y cada incorrecta resta 1. El menú
+        permite jugar la trivia completa, responder una pregunta al azar, ver el
+        ranking de puntajes y reiniciar la partida. Los puntajes se guardan en
+        LocalStorage para mantener la persistencia de datos.
+      </h2>
+
+      <!-- Menú principal -->
+      <div class="menu">
+        <button id="btnJugar">Jugar trivia completa</button>
+        <button id="btnAzar">Pregunta al azar</button>
+        <button id="btnRanking">Ver ranking</button>
+        <button id="btnReset">Reiniciar puntaje</button>
+      </div>
+
+      <!-- Contenedores dinámicos -->
+      <div id="pregunta"></div>
+      <div id="opciones"></div>
+      <div id="resultado"></div>
+      <div id="ranking"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
